@@ -1,0 +1,11 @@
+"use strict";
+let names = ["Alice", "Bob", "Charlie"];
+let grades = [85, 92, 78];
+let isEnrolled = [true, false, true];
+console.log(names);
+console.log(grades);
+console.log(isEnrolled);
+let product = ["Laptop", "Smartphone", "Tablet"];
+console.log(product);
+let Locations = ["New York", 40.7128, -74.0060];
+console.log(Locations);
